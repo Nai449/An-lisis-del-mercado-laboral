@@ -1,0 +1,51 @@
+job_title,company,location,salary,experience_level,employment_type,remote_ratio,required_skill
+Data Analyst,TechNova,Mexico,28000,Junior,Full-Time,100,Python
+Data Scientist,DataLab,USA,85000,Senior,Full-Time,100,Python
+ML Engineer,AI Solutions,Canada,76000,Mid,Full-Time,50,TensorFlow
+BI Analyst,Vision Corp,Mexico,32000,Junior,Full-Time,0,Power BI
+Data Analyst,SoftTech,Spain,34000,Mid,Full-Time,50,SQL
+AI Engineer,FutureAI,Germany,90000,Senior,Full-Time,100,PyTorch
+Data Scientist,CloudData,USA,95000,Senior,Full-Time,100,Python
+Business Analyst,Innova,Mexico,27000,Junior,Full-Time,0,Excel
+Data Engineer,DataWorks,Canada,72000,Mid,Full-Time,100,SQL
+ML Engineer,NeuralTech,USA,88000,Senior,Full-Time,50,Python
+Data Analyst,NextGen,Mexico,29000,Junior,Full-Time,50,Tableau
+Data Scientist,SmartAI,France,81000,Mid,Full-Time,100,R
+BI Developer,Analytics Pro,Mexico,36000,Mid,Full-Time,0,Power BI
+AI Researcher,DeepVision,USA,120000,Senior,Full-Time,100,Python
+Data Engineer,SkyData,UK,70000,Mid,Full-Time,50,Spark
+Data Analyst,BlueTech,Mexico,31000,Junior,Full-Time,100,SQL
+ML Engineer,QuantumAI,Germany,91000,Senior,Full-Time,100,TensorFlow
+Data Scientist,OpenData,Canada,79000,Mid,Full-Time,50,Python
+Business Analyst,DataMind,Mexico,30000,Junior,Full-Time,0,Excel
+Data Engineer,FutureTech,USA,98000,Senior,Full-Time,100,AWS
+AI Engineer,VisionSoft,Spain,83000,Mid,Full-Time,50,PyTorch
+Data Analyst,LogicData,Mexico,33000,Mid,Full-Time,100,Python
+Data Scientist,AI Labs,USA,102000,Senior,Full-Time,100,Python
+BI Analyst,Insight Corp,Canada,65000,Mid,Full-Time,50,Power BI
+ML Engineer,CleverAI,Germany,94000,Senior,Full-Time,100,TensorFlow
+Data Engineer,BigData Inc,USA,99000,Senior,Full-Time,100,Spark
+Business Analyst,SmartBusiness,Mexico,29500,Junior,Full-Time,0,Excel
+Data Analyst,CodeVision,Argentina,25000,Junior,Full-Time,50,SQL
+Data Scientist,DataPeak,Brazil,68000,Mid,Full-Time,100,R
+AI Engineer,FutureMind,USA,115000,Senior,Full-Time,100,PyTorch
+Data Engineer,CloudWorks,Canada,76000,Mid,Full-Time,50,AWS
+Data Analyst,InnovaTech,Mexico,31000,Junior,Full-Time,100,Python
+BI Developer,DataHouse,Chile,42000,Mid,Full-Time,50,Power BI
+ML Engineer,BrainSoft,USA,93000,Senior,Full-Time,100,TensorFlow
+Data Scientist,NeuralWorks,Germany,87000,Mid,Full-Time,50,Python
+Business Analyst,LogicSoft,Mexico,28000,Junior,Full-Time,0,Excel
+AI Engineer,DeepFuture,Canada,89000,Senior,Full-Time,100,PyTorch
+Data Engineer,DigitalData,Spain,71000,Mid,Full-Time,100,Spark
+Data Analyst,VisionData,Mexico,32000,Mid,Full-Time,50,Tableau
+Data Scientist,InsightAI,USA,98000,Senior,Full-Time,100,Python
+BI Analyst,FutureBI,UK,67000,Mid,Full-Time,50,Power BI
+ML Engineer,TechBrain,Germany,92000,Senior,Full-Time,100,TensorFlow
+Data Engineer,SmartCloud,USA,101000,Senior,Full-Time,100,AWS
+Business Analyst,DataSolutions,Mexico,30500,Junior,Full-Time,0,Excel
+Data Analyst,BlueAnalytics,Peru,26000,Junior,Full-Time,50,SQL
+AI Engineer,AI Global,USA,118000,Senior,Full-Time,100,PyTorch
+Data Scientist,OpenVision,Canada,83000,Mid,Full-Time,50,R
+Data Engineer,FutureData,Mexico,45000,Mid,Full-Time,100,Python
+BI Developer,Analytics360,Spain,47000,Mid,Full-Time,50,Power BI
+ML Engineer,NeuroSoft,USA,97000,Senior,Full-Time,100,TensorFlow
